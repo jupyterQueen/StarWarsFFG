@@ -6,10 +6,11 @@
 
   .charname {
     width: 100%;
+    
     input {
       color: rgb(19, 65, 3);
       border: 0;
-
+      
       &:focus {
         box-shadow: 0 0 5px rgb(125, 169, 194);
         background-color: rgb(125, 169, 194);
